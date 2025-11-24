@@ -1,0 +1,32 @@
+body{
+  font-family: Arial;
+  margin:0;
+  background:linear-gradient(to right,#e3f2fd,#bbdefb);
+}
+
+header{
+  background:#0d47a1;
+  text-align:center;
+  padding:12px;
+}
+
+header a{
+  color:#fff;
+  margin:0 12px;
+  text-decoration:none;
+}
+
+header a:hover{
+  text-decoration:none;
+}
+
+form{
+  width:80%;
+  margin:20px auto;
+  background:#fff;
+  padding:20px;
+  
+}
+textarea{
+    resize: none;
+}
